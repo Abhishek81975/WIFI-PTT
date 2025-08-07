@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WiFi-PTT Terminal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Blinking Header -->
+  <header class="page-header">
+    <h1 class="blinking"> WiFi PENETRATION TESTING  TERMINAL</h1>
+    <p>WiFi Penetration Testing Toolkit by <strong>Abhishek Tubaki</strong></p>
+  </header>
+
+  <!-- Terminal UI -->
+  <div class="laptop">
+    <div class="screen-bezel">
+      <div class="terminal">
+        <div class="terminal-header">
+          <span class="green">[+] Terminal Access</span>
+        </div>
+        <div class="terminal-body">
+          <div class="console-output" id="output">
+            Type <code>scan</code> or <code>report</code> to begin...
+          </div>
+          <div class="console-input">
+            <span class="prompt">$</span>
+            <input type="text" id="command" placeholder="Type a command..." autofocus />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="laptop-base"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
